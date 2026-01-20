@@ -2,7 +2,7 @@
 
 ## Overview
 
-Sport Planner is a web-based training management application built with **React** and **Tailwind CSS**. It allows athletes to plan, track, and analyze their multi-sport training schedules across an 8-week planning horizon.
+Sport Planner is a web-based training management application built with **React** and **Tailwind CSS**. It allows athletes to plan, track, and analyze their multi-sport training schedules.
 
 ---
 
@@ -101,6 +101,10 @@ Sport-Planner/
 4. Use the Inputs tab to set your personal fitness thresholds
 5. Back up your data regularly using the Backup button
 
+## Debugging and Developping
+
+To run the html file when debugging and developing, run: `python -m http.server 8000` in the terminal.
+Then in chrome, go to [http.server 8000](http://localhost:8000) to see the web application
+
 ---
 
-*More detailed documentation for each component will be added in subsequent wiki pages.*
